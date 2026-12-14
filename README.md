@@ -18,7 +18,6 @@
 ![](https://img.shields.io/badge/-Beautiful%20Soup-0e0e1a?style=flat-square\&logo=python\&logoColor=7c6ee0)
 ![](https://img.shields.io/badge/-REST%20APIs-0e0e1a?style=flat-square\&logo=fastapi\&logoColor=7c6ee0)
 ![](https://img.shields.io/badge/-C-0e0e1a?style=flat-square\&logo=c\&logoColor=7c6ee0)
-![](https://img.shields.io/badge/-C++-0e0e1a?style=flat-square\&logo=cplusplus\&logoColor=7c6ee0)
 ![](https://img.shields.io/badge/-Java-0e0e1a?style=flat-square\&logo=java\&logoColor=7c6ee0)
 ![](https://img.shields.io/badge/-Git-0e0e1a?style=flat-square\&logo=git\&logoColor=7c6ee0)
 
