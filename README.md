@@ -52,7 +52,7 @@ class Me:
     ]
 
     currently = "Cracking DSA + Building with Data + Building Websites"
-    fun_fact = "My bugs have bugs"
+    fun_fact = "My bugs have bugs."
 ```
 
 <br/>
